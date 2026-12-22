@@ -1,19 +1,60 @@
-# 💫 About Me:
-⚡ Fun fact I'm bad at Osu
+<!-- ================= HEADER ================= -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:151515,35:243B5A,60:5A3D8C,80:8A5CCF,100:3F7CFF&height=220&section=header&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40)
 
+<!-- ================= TYPING ================= -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=6AA8FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Hi+There%2C+I%27m+Rion+%2F+Neris;Indonesian+Student;Frontend+Developer;Backend+Developer;AI%2FML+Enthusiast;Software+Developer" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/jCDF8ENT3w) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@HakiouDerion) 
+<p align="center">
+  Hi There, I'm an Indonesian student with a strong interest in technology and programming.<br/>
+  ⚡ Fun fact: I'm bad at Osu
+</p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Daymons15432&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Daymons15432&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Daymons15432&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Daymons15432&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.hakiourion.my.id"><img src="https://img.shields.io/badge/Website-hakiourion.my.id-3F7CFF?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://www.youtube.com/@HakiouDerion"><img src="https://img.shields.io/badge/YouTube-@HakiouDerion-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
+  <a href="https://github.com/Kiourin-Studio"><img src="https://img.shields.io/badge/Organization-Kiourin--Studio-8A5CCF?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Organization" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Daymons15432&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<h2 align="center">⚡ Tech Stack</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin,go,rust,cpp&amp;perline=8" alt="Programming languages" />
+</p>
+
+<h3 align="center">🎨 Frontend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs,vue&amp;perline=6" alt="Frontend" />
+</p>
+
+<h3 align="center">⚙️ Backend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,bun&amp;perline=2" alt="Backend" />
+</p>
+
+<h3 align="center">🧠 AI / ML</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&amp;perline=3" alt="AI / ML" />
+</p>
+
+<h3 align="center">🚀 DevOps</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker&amp;perline=3" alt="DevOps" />
+</p>
+
+---
+
+<h2 align="center">📊 Most Used Languages</h2>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Daymons15432&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;hide_title=true&amp;title_color=6AA8FF&amp;text_color=FFFFFF&amp;bg_color=151515&amp;border_color=243B5A" alt="Top languages" />
+</p>
+
+<!-- ================= FOOTER ================= -->
+![Footer](https://capsule-render.vercel.app/api?type=waving&amp;color=0:3F7CFF,40:5A3D8C,70:243B5A,100:151515&amp;height=120&amp;section=footer)
