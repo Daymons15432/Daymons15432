@@ -53,7 +53,7 @@
 <h2 align="center">📊 Most Used Languages</h2>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Daymons15432&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;hide_title=true&amp;title_color=6AA8FF&amp;text_color=FFFFFF&amp;bg_color=151515&amp;border_color=243B5A" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app//api/top-langs?username=Daymons15432&layout=compact&hide_title=true&langs_count=20&amp;hide_border=true&amp;hide_title=true&amp;title_color=6AA8FF&amp;text_color=FFFFFF&amp;bg_color=151515&amp;border_color=243B5A" alt="Top languages" />
 </p>
 
 <!-- ================= FOOTER ================= -->
